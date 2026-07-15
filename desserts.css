@@ -1,0 +1,364 @@
+/*=========================================
+        GOOGLE FONTS
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/*=========================================
+            RESET
+=========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#E9D5B5;
+    color:#3b2d26;
+    overflow-x:hidden;
+
+}
+
+a{
+
+    text-decoration:none;
+    color:inherit;
+
+}
+
+/*=========================================
+            HEADER
+=========================================*/
+
+header{
+
+    width:100%;
+    height:90px;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 8%;
+
+    background:#f7f2eb;
+
+    z-index:1000;
+
+}
+
+.logo{
+
+    font-size:42px;
+    font-family:'Cormorant Garamond',serif;
+    font-weight:700;
+
+}
+
+.logo span{
+
+    color:#9d6f52;
+
+}
+
+nav ul{
+
+    list-style:none;
+    display:flex;
+    gap:40px;
+
+}
+
+nav ul li a{
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+
+    color:#9d6f52;
+
+}
+
+.nav-icons{
+
+    display:flex;
+    gap:22px;
+    font-size:20px;
+
+}
+
+.nav-icons a{
+
+    transition:.3s;
+
+}
+
+.nav-icons a:hover{
+
+    color:#9d6f52;
+    transform:translateY(-3px);
+
+}
+
+/*=========================================
+        DESSERT PAGE
+=========================================*/
+
+.dessert-page{
+
+    width:100%;
+    padding:130px 8% 80px;
+
+}
+
+.dessert-page h1{
+
+    text-align:center;
+    font-size:60px;
+    font-family:'Cormorant Garamond',serif;
+    margin-bottom:15px;
+
+}
+
+.dessert-page p{
+
+    max-width:650px;
+    margin:0 auto 60px;
+    text-align:center;
+    color:#6b5b55;
+    line-height:30px;
+
+}
+
+/*=========================================
+        GRID
+=========================================*/
+
+.dessert-grid{
+
+    display:grid;
+    grid-template-columns:repeat(3,320px);
+    justify-content:center;
+    gap:35px;
+
+}
+
+/*=========================================
+        CARD
+=========================================*/
+
+.dessert-card{
+
+    background:white;
+    border-radius:25px;
+    padding:20px;
+    text-align:center;
+
+    position:relative;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.dessert-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.15);
+
+}
+
+/*=========================================
+        WISHLIST
+=========================================*/
+
+.wishlist{
+
+    position:absolute;
+
+    top:18px;
+    right:18px;
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    background:#f5ede6;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.wishlist i{
+
+    color:#8b5a42;
+    font-size:18px;
+
+}
+
+.wishlist:hover{
+
+    background:#8b5a42;
+
+}
+
+.wishlist:hover i{
+
+    color:white;
+
+}
+
+/*=========================================
+        IMAGE
+=========================================*/
+
+.dessert-card img{
+
+    width:230px;
+    height:170px;
+
+    object-fit:cover;
+
+    border-radius:18px;
+
+    display:block;
+
+    margin:15px auto 0;
+
+}
+
+
+/*=========================================
+        TITLE
+=========================================*/
+
+.dessert-card h3{
+
+    margin-top:20px;
+
+    font-size:28px;
+
+    font-family:'Cormorant Garamond',serif;
+
+}
+
+/*=========================================
+        STARS
+=========================================*/
+
+.stars{
+
+    color:#d6a419;
+
+    margin:10px 0;
+
+    letter-spacing:2px;
+
+}
+
+/*=========================================
+        PRICE
+=========================================*/
+
+.dessert-card h4{
+
+    color:#8b5a42;
+
+    font-size:24px;
+
+    margin-bottom:18px;
+
+}
+
+/*=========================================
+        BUTTON
+=========================================*/
+
+.dessert-card button{
+
+    border:none;
+
+    padding:14px 35px;
+
+    border-radius:40px;
+
+    background:#8b5a42;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.dessert-card button:hover{
+
+    background:#6d4635;
+
+    transform:scale(1.05);
+
+}
+
+/*=========================================
+        RESPONSIVE
+=========================================*/
+
+@media(max-width:1100px){
+
+.dessert-grid{
+
+grid-template-columns:repeat(2,320px);
+
+}
+
+}
+
+@media(max-width:768px){
+
+nav{
+
+display:none;
+
+}
+
+.dessert-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.dessert-card{
+
+max-width:330px;
+margin:auto;
+
+}
+
+.dessert-page h1{
+
+font-size:48px;
+
+}
+
+}

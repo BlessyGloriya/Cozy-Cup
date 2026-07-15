@@ -1,0 +1,381 @@
+/*=========================================
+        GOOGLE FONTS
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/*=========================================
+            RESET
+=========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#E9D5B5;
+    color:#3b2d26;
+    overflow-x:hidden;
+
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/*=========================================
+            HEADER
+=========================================*/
+
+header{
+
+    width:100%;
+    height:90px;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 8%;
+
+    background:#f7f2eb;
+
+    z-index:1000;
+
+}
+
+.logo{
+
+    font-size:42px;
+    font-family:'Cormorant Garamond',serif;
+    font-weight:700;
+
+}
+
+.logo span{
+
+    color:#9d6f52;
+
+}
+
+nav ul{
+
+    display:flex;
+    gap:40px;
+    list-style:none;
+
+}
+
+nav ul li a{
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+
+    color:#9d6f52;
+
+}
+
+.nav-icons{
+
+    display:flex;
+    gap:22px;
+    font-size:20px;
+
+}
+
+.nav-icons a:hover{
+
+    color:#9d6f52;
+
+}
+
+/*=========================================
+            ABOUT PAGE
+=========================================*/
+
+.about-page{
+
+    padding:130px 8% 80px;
+
+}
+
+.about-page h1{
+
+    text-align:center;
+
+    font-size:62px;
+
+    font-family:'Cormorant Garamond',serif;
+
+    margin-bottom:20px;
+
+}
+
+.intro{
+
+    text-align:center;
+
+    max-width:720px;
+
+    margin:0 auto 70px;
+
+    line-height:32px;
+
+    color:#6b5b55;
+
+}
+
+/*=========================================
+            STORY
+=========================================*/
+
+.story{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:60px;
+
+    margin-bottom:90px;
+
+}
+
+.story img{
+
+    width:430px;
+
+    height:500px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.story-text{
+
+    flex:1;
+
+}
+
+.story-text h2{
+
+    font-size:46px;
+
+    font-family:'Cormorant Garamond',serif;
+
+    margin-bottom:20px;
+
+}
+
+.story-text p{
+
+    line-height:30px;
+
+    color:#6b5b55;
+
+    margin-bottom:20px;
+
+}
+
+/*=========================================
+        FEATURES
+=========================================*/
+
+.features{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+    margin-bottom:90px;
+
+}
+
+.feature{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.feature:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.feature i{
+
+    font-size:42px;
+
+    color:#9d6f52;
+
+    margin-bottom:20px;
+
+}
+
+.feature h3{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:28px;
+
+    margin-bottom:15px;
+
+}
+
+.feature p{
+
+    color:#6b5b55;
+
+    line-height:28px;
+
+}
+
+/*=========================================
+            TIMELINE
+=========================================*/
+
+.timeline{
+
+    margin-top:40px;
+
+}
+
+.timeline h2{
+
+    text-align:center;
+
+    font-size:48px;
+
+    font-family:'Cormorant Garamond',serif;
+
+    margin-bottom:50px;
+
+}
+
+.timeline-item{
+
+    background:white;
+
+    padding:25px 35px;
+
+    border-left:6px solid #9d6f52;
+
+    margin-bottom:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.timeline-item h3{
+
+    color:#9d6f52;
+
+    margin-bottom:10px;
+
+    font-size:26px;
+
+}
+
+.timeline-item p{
+
+    color:#6b5b55;
+
+}
+
+/*=========================================
+            RESPONSIVE
+=========================================*/
+
+@media(max-width:1000px){
+
+.story{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.story img{
+
+width:100%;
+
+max-width:400px;
+
+height:450px;
+
+}
+
+.features{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+nav{
+
+display:none;
+
+}
+
+.about-page{
+
+padding:120px 20px 60px;
+
+}
+
+.about-page h1{
+
+font-size:48px;
+
+}
+
+.features{
+
+grid-template-columns:1fr;
+
+}
+
+.story img{
+
+height:380px;
+
+}
+
+}
